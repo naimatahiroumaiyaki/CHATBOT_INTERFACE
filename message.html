@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BAGRIGuide - Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Chat Container -->
+         <div class="chat-header">
+                BAGRIGuide - Banque Agricole du Niger
+            </div>
+        <div class="chat-container" id="chat-section">
+            
+            <div id="chat-box">
+                <div class="message bot-msg">
+                    Bonjour ! Je suis BAGRIGuide, l'assistant de la Banque Agricole du Niger. Comment puis-je vous aider aujourd'hui ?
+                </div>
+            </div>
+            <div id="loader" class="loader" style="display:none;">
+
+            </div>
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Tapez votre message...">
+                <button id="sendMsg">ENVOYER</button>
+            </div>
+        </div>
+        <div class="log-out">
+            <button id="logout">log Out</button>
+        </div>
+        
+        <div class="footer">
+            <div class="platform-info">
+                <strong>BANQUE AGRICOLE DU NIGER</strong><br>
+                | (227) 20 73 13 50 | contact@bagriniger.ne |
+            </div>
+        </div>
+    </div>
+
+    <script src="chat.js"></script>
+</body>
+</html>
